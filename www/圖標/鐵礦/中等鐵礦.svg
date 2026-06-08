@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="oreBase" x1="21" y1="16" x2="103" y2="116" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#a5b1b5"/>
+      <stop offset="0.48" stop-color="#556168"/>
+      <stop offset="1" stop-color="#20292e"/>
+    </linearGradient>
+    <linearGradient id="steelVein" x1="42" y1="20" x2="92" y2="104" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#d4eff9"/>
+      <stop offset="0.44" stop-color="#8fb3c6"/>
+      <stop offset="1" stop-color="#496a7d"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="6" stdDeviation="5" flood-color="#000" flood-opacity="0.58"/>
+    </filter>
+  </defs>
+  <path d="M16 71 33 24 69 12 110 37 118 76 91 113 43 116Z" fill="url(#oreBase)" stroke="#11181b" stroke-width="5" filter="url(#shadow)"/>
+  <path d="M33 24 55 54 16 71Z" fill="#b4bec0" opacity="0.68"/>
+  <path d="M55 54 69 12 93 59Z" fill="#78878b" opacity="0.86"/>
+  <path d="M55 54 93 59 91 113 43 116Z" fill="#344148" opacity="0.8"/>
+  <path d="M93 59 110 37 118 76 91 113Z" fill="#243238" opacity="0.92"/>
+  <path d="M41 93 63 53 80 49 68 83 92 100 66 97Z" fill="url(#steelVein)" opacity="0.84"/>
+  <path d="M42 40 54 32 68 36 56 46Z" fill="#d7f6ff" opacity="0.55"/>
+  <path d="M80 25 102 40 91 44Z" fill="#e3f8ff" opacity="0.36"/>
+  <path d="M25 73 44 105 25 94Z" fill="#c0ccd0" opacity="0.32"/>
+</svg>

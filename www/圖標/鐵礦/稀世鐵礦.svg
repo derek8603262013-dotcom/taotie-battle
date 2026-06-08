@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <radialGradient id="coreGlow" cx="52%" cy="40%" r="58%">
+      <stop offset="0" stop-color="#f9d6ff"/>
+      <stop offset="0.34" stop-color="#9a62ff"/>
+      <stop offset="0.72" stop-color="#2b2449"/>
+      <stop offset="1" stop-color="#090b12"/>
+    </radialGradient>
+    <linearGradient id="voidOre" x1="20" y1="13" x2="107" y2="118" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#a89dcb"/>
+      <stop offset="0.42" stop-color="#332b53"/>
+      <stop offset="1" stop-color="#080a11"/>
+    </linearGradient>
+    <linearGradient id="mythVein" x1="38" y1="12" x2="92" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff5ff"/>
+      <stop offset="0.28" stop-color="#e6a2ff"/>
+      <stop offset="0.62" stop-color="#826cff"/>
+      <stop offset="1" stop-color="#2f3dff"/>
+    </linearGradient>
+    <filter id="mythGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="7" stdDeviation="5" flood-color="#000" flood-opacity="0.62"/>
+      <feDropShadow dx="0" dy="0" stdDeviation="7" flood-color="#9a62ff" flood-opacity="0.62"/>
+      <feDropShadow dx="0" dy="0" stdDeviation="3" flood-color="#ffffff" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <path d="M13 74 30 22 67 7 111 33 121 75 91 117 39 120Z" fill="url(#voidOre)" stroke="#05070d" stroke-width="5" filter="url(#mythGlow)"/>
+  <path d="M30 22 54 54 13 74Z" fill="#bdb3d9" opacity="0.52"/>
+  <path d="M54 54 67 7 93 56Z" fill="#6a5b92" opacity="0.78"/>
+  <path d="M54 54 93 56 91 117 39 120Z" fill="#1d1b32" opacity="0.86"/>
+  <path d="M93 56 111 33 121 75 91 117Z" fill="#0d1020" opacity="0.96"/>
+  <path d="M34 98 52 68 42 49 60 57 67 18 76 56 99 40 83 72 101 101 70 86 55 114Z" fill="url(#mythVein)" opacity="0.96"/>
+  <path d="M58 61 67 18 73 61 67 86Z" fill="#fff8ff" opacity="0.42"/>
+  <circle cx="70" cy="66" r="21" fill="url(#coreGlow)" opacity="0.18"/>
+  <path d="M82 73 101 101 70 86Z" fill="#b392ff" opacity="0.38"/>
+  <path d="M29 74 42 110 22 92Z" fill="#f2dcff" opacity="0.2"/>
+</svg>

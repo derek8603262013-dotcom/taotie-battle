@@ -1,0 +1,137 @@
+﻿[
+    {
+        "source":  "weapon system\\art-samples\\2026-06-06-bow-samples\\sample-01-common-militia-ash-shortbow-source.webp",
+        "slug":  "sample-01-common-militia-ash-shortbow",
+        "shape":  "oneByThree",
+        "key":  "#00ff00",
+        "name":  "民兵梣木短弓",
+        "generated":  "C:\\Users\\derek\\.codex\\generated_images\\019e98b8-3eb0-7d93-bef4-3c2776cd5b76\\ig_0385273a3e630ac3016a242f52f948819191ecef0b0f2f4a70.png",
+        "rarity":  "common"
+    },
+    {
+        "source":  "weapon system\\art-samples\\2026-06-06-bow-samples\\sample-02-common-goblin-thorn-recurve-source.webp",
+        "slug":  "sample-02-common-goblin-thorn-recurve",
+        "shape":  "twoByThree",
+        "key":  "#ff00ff",
+        "name":  "哥布林棘木反曲弓",
+        "generated":  "C:\\Users\\derek\\.codex\\generated_images\\019e98b8-3eb0-7d93-bef4-3c2776cd5b76\\ig_0385273a3e630ac3016a242faa5eec81918537b860c9869eeb.png",
+        "rarity":  "common"
+    },
+    {
+        "source":  "weapon system\\art-samples\\2026-06-06-bow-samples\\sample-03-common-hunter-yew-longbow-source.webp",
+        "slug":  "sample-03-common-hunter-yew-longbow",
+        "shape":  "oneByFour",
+        "key":  "#00ff00",
+        "name":  "獵戶紫杉長弓",
+        "generated":  "C:\\Users\\derek\\.codex\\generated_images\\019e98b8-3eb0-7d93-bef4-3c2776cd5b76\\ig_0385273a3e630ac3016a242ffb206c8191bad64d54f39e5b5f.png",
+        "rarity":  "common"
+    },
+    {
+        "source":  "weapon system\\art-samples\\2026-06-06-bow-samples\\sample-04-common-bonetip-raider-bow-source.webp",
+        "slug":  "sample-04-common-bonetip-raider-bow",
+        "shape":  "twoByThree",
+        "key":  "#00ff00",
+        "name":  "骨梢掠奪弓",
+        "generated":  "C:\\Users\\derek\\.codex\\generated_images\\019e98b8-3eb0-7d93-bef4-3c2776cd5b76\\ig_0385273a3e630ac3016a243040e0748191a37bd5721f0f31e2.png",
+        "rarity":  "common"
+    },
+    {
+        "source":  "weapon system\\art-samples\\2026-06-06-bow-samples\\sample-05-common-ropeback-fisher-bow-source.webp",
+        "slug":  "sample-05-common-ropeback-fisher-bow",
+        "shape":  "twoByThree",
+        "key":  "#00ff00",
+        "name":  "繩背漁獵弓",
+        "generated":  "C:\\Users\\derek\\.codex\\generated_images\\019e98b8-3eb0-7d93-bef4-3c2776cd5b76\\ig_0385273a3e630ac3016a24307b2d0481918d1ba3aafc9b665f.png",
+        "rarity":  "common"
+    },
+    {
+        "source":  "weapon system\\art-samples\\2026-06-06-bow-samples\\sample-06-rare-ironbound-warbow-source.webp",
+        "slug":  "sample-06-rare-ironbound-warbow",
+        "shape":  "twoByFour",
+        "key":  "#00ff00",
+        "name":  "鐵箍戰弓",
+        "generated":  "C:\\Users\\derek\\.codex\\generated_images\\019e98b8-3eb0-7d93-bef4-3c2776cd5b76\\ig_0385273a3e630ac3016a2430bc3dd4819197a236ad2884a1ca.png",
+        "rarity":  "uncommon"
+    },
+    {
+        "source":  "weapon system\\art-samples\\2026-06-06-bow-samples\\sample-07-rare-frostpine-recurve-source.webp",
+        "slug":  "sample-07-rare-frostpine-recurve",
+        "shape":  "twoByFour",
+        "key":  "#00ff00",
+        "name":  "霜松反曲弓",
+        "generated":  "C:\\Users\\derek\\.codex\\generated_images\\019e98b8-3eb0-7d93-bef4-3c2776cd5b76\\ig_0385273a3e630ac3016a2430fbcd3c8191917c41d8e637dc5c.png",
+        "rarity":  "uncommon"
+    },
+    {
+        "source":  "weapon system\\art-samples\\2026-06-06-bow-samples\\sample-08-rare-emberhorn-composite-source.webp",
+        "slug":  "sample-08-rare-emberhorn-composite",
+        "shape":  "twoByThree",
+        "key":  "#00ff00",
+        "name":  "燼角複合弓",
+        "generated":  "C:\\Users\\derek\\.codex\\generated_images\\019e98b8-3eb0-7d93-bef4-3c2776cd5b76\\ig_0385273a3e630ac3016a24314e7d108191b062ab71fa1785be.png",
+        "rarity":  "uncommon"
+    },
+    {
+        "source":  "weapon system\\art-samples\\2026-06-06-bow-samples\\sample-09-rare-venomroot-serpent-bow-source.webp",
+        "slug":  "sample-09-rare-venomroot-serpent-bow",
+        "shape":  "twoByFour",
+        "key":  "#ff00ff",
+        "name":  "毒根蛇紋弓",
+        "generated":  "C:\\Users\\derek\\.codex\\generated_images\\019e98b8-3eb0-7d93-bef4-3c2776cd5b76\\ig_0385273a3e630ac3016a2431971b948191b54075faffdf2f65.png",
+        "rarity":  "uncommon"
+    },
+    {
+        "source":  "weapon system\\art-samples\\2026-06-06-bow-samples\\sample-10-rare-moonlit-silver-longbow-source.webp",
+        "slug":  "sample-10-rare-moonlit-silver-longbow",
+        "shape":  "twoByFour",
+        "key":  "#00ff00",
+        "name":  "月銀長弓",
+        "generated":  "C:\\Users\\derek\\.codex\\generated_images\\019e98b8-3eb0-7d93-bef4-3c2776cd5b76\\ig_0385273a3e630ac3016a2431e035f481919919f1f1d484cf7c.png",
+        "rarity":  "uncommon"
+    },
+    {
+        "source":  "weapon system\\art-samples\\2026-06-06-bow-samples\\sample-11-elite-dragonbone-greatbow-source.webp",
+        "slug":  "sample-11-elite-dragonbone-greatbow",
+        "shape":  "threeByFour",
+        "key":  "#00ff00",
+        "name":  "龍骨巨弓",
+        "generated":  "C:\\Users\\derek\\.codex\\generated_images\\019e98b8-3eb0-7d93-bef4-3c2776cd5b76\\ig_0385273a3e630ac3016a24322458e48191820787bb591c287f.png",
+        "rarity":  "elite"
+    },
+    {
+        "source":  "weapon system\\art-samples\\2026-06-06-bow-samples\\sample-12-elite-shadowglass-eclipse-bow-source.webp",
+        "slug":  "sample-12-elite-shadowglass-eclipse-bow",
+        "shape":  "twoByFour",
+        "key":  "#00ff00",
+        "name":  "影玻蝕月弓",
+        "generated":  "C:\\Users\\derek\\.codex\\generated_images\\019e98b8-3eb0-7d93-bef4-3c2776cd5b76\\ig_0385273a3e630ac3016a243272d08081919438ddb55d880070.png",
+        "rarity":  "elite"
+    },
+    {
+        "source":  "weapon system\\art-samples\\2026-06-06-bow-samples\\sample-13-elite-thunderbranch-storm-bow-source.webp",
+        "slug":  "sample-13-elite-thunderbranch-storm-bow",
+        "shape":  "twoByFour",
+        "key":  "#00ff00",
+        "name":  "雷枝風暴弓",
+        "generated":  "C:\\Users\\derek\\.codex\\generated_images\\019e98b8-3eb0-7d93-bef4-3c2776cd5b76\\ig_0385273a3e630ac3016a2432b6bea48191a6a7222ca54e1b15.png",
+        "rarity":  "elite"
+    },
+    {
+        "source":  "weapon system\\art-samples\\2026-06-06-bow-samples\\sample-14-elite-saintwood-sunrelic-bow-source.webp",
+        "slug":  "sample-14-elite-saintwood-sunrelic-bow",
+        "shape":  "twoByFour",
+        "key":  "#00ff00",
+        "name":  "聖木日輪弓",
+        "generated":  "C:\\Users\\derek\\.codex\\generated_images\\019e98b8-3eb0-7d93-bef4-3c2776cd5b76\\ig_0385273a3e630ac3016a24332c5d08819194dc88be4665f42b.png",
+        "rarity":  "elite"
+    },
+    {
+        "source":  "weapon system\\art-samples\\2026-06-06-bow-samples\\sample-15-elite-bloodthorn-soulbow-source.webp",
+        "slug":  "sample-15-elite-bloodthorn-soulbow",
+        "shape":  "threeByFour",
+        "key":  "#ff00ff",
+        "name":  "血棘魂弓",
+        "generated":  "C:\\Users\\derek\\.codex\\generated_images\\019e98b8-3eb0-7d93-bef4-3c2776cd5b76\\ig_0385273a3e630ac3016a24337a6b70819197b9f10ec7caa10b.png",
+        "rarity":  "elite"
+    }
+]

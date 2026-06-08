@@ -1,0 +1,8 @@
+﻿{
+  "appId": "com.taotie.battle",
+  "appName": "吞噬亂鬥",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}

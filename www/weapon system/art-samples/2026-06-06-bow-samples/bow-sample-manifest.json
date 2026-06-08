@@ -1,0 +1,287 @@
+[
+  {
+    "slug": "sample-01-common-militia-ash-shortbow",
+    "name": "民兵梣木短弓",
+    "rarity": "common",
+    "shape": "oneByThree",
+    "source": "sample-01-common-militia-ash-shortbow-source.webp",
+    "alphaRaw": "sample-01-common-militia-ash-shortbow-alpha-raw.webp",
+    "preview": "sample-01-common-militia-ash-shortbow-preview.webp",
+    "sourceWidth": 724,
+    "sourceHeight": 2172,
+    "width": 281,
+    "height": 2151,
+    "bbox": {
+      "left": 201,
+      "top": 7,
+      "width": 281,
+      "height": 2151
+    }
+  },
+  {
+    "slug": "sample-02-common-goblin-thorn-recurve",
+    "name": "哥布林棘木反曲弓",
+    "rarity": "common",
+    "shape": "twoByThree",
+    "source": "sample-02-common-goblin-thorn-recurve-source.webp",
+    "alphaRaw": "sample-02-common-goblin-thorn-recurve-alpha-raw.webp",
+    "preview": "sample-02-common-goblin-thorn-recurve-preview.webp",
+    "sourceWidth": 1024,
+    "sourceHeight": 1536,
+    "width": 432,
+    "height": 1463,
+    "bbox": {
+      "left": 275,
+      "top": 32,
+      "width": 432,
+      "height": 1463
+    }
+  },
+  {
+    "slug": "sample-03-common-hunter-yew-longbow",
+    "name": "獵戶紫杉長弓",
+    "rarity": "common",
+    "shape": "oneByFour",
+    "source": "sample-03-common-hunter-yew-longbow-source.webp",
+    "alphaRaw": "sample-03-common-hunter-yew-longbow-alpha-raw.webp",
+    "preview": "sample-03-common-hunter-yew-longbow-preview.webp",
+    "sourceWidth": 768,
+    "sourceHeight": 2048,
+    "width": 212,
+    "height": 2025,
+    "bbox": {
+      "left": 264,
+      "top": 0,
+      "width": 212,
+      "height": 2025
+    }
+  },
+  {
+    "slug": "sample-04-common-bonetip-raider-bow",
+    "name": "骨梢掠奪弓",
+    "rarity": "common",
+    "shape": "twoByThree",
+    "source": "sample-04-common-bonetip-raider-bow-source.webp",
+    "alphaRaw": "sample-04-common-bonetip-raider-bow-alpha-raw.webp",
+    "preview": "sample-04-common-bonetip-raider-bow-preview.webp",
+    "sourceWidth": 1024,
+    "sourceHeight": 1536,
+    "width": 300,
+    "height": 1514,
+    "bbox": {
+      "left": 309,
+      "top": 12,
+      "width": 300,
+      "height": 1514
+    }
+  },
+  {
+    "slug": "sample-05-common-ropeback-fisher-bow",
+    "name": "繩背漁獵弓",
+    "rarity": "common",
+    "shape": "twoByThree",
+    "source": "sample-05-common-ropeback-fisher-bow-source.webp",
+    "alphaRaw": "sample-05-common-ropeback-fisher-bow-alpha-raw.webp",
+    "preview": "sample-05-common-ropeback-fisher-bow-preview.webp",
+    "sourceWidth": 724,
+    "sourceHeight": 2172,
+    "width": 299,
+    "height": 2157,
+    "bbox": {
+      "left": 195,
+      "top": 4,
+      "width": 299,
+      "height": 2157
+    }
+  },
+  {
+    "slug": "sample-06-rare-ironbound-warbow",
+    "name": "鐵箍戰弓",
+    "rarity": "uncommon",
+    "shape": "twoByFour",
+    "source": "sample-06-rare-ironbound-warbow-source.webp",
+    "alphaRaw": "sample-06-rare-ironbound-warbow-alpha-raw.webp",
+    "preview": "sample-06-rare-ironbound-warbow-preview.webp",
+    "sourceWidth": 887,
+    "sourceHeight": 1774,
+    "width": 342,
+    "height": 1765,
+    "bbox": {
+      "left": 240,
+      "top": 0,
+      "width": 342,
+      "height": 1765
+    }
+  },
+  {
+    "slug": "sample-07-rare-frostpine-recurve",
+    "name": "霜松反曲弓",
+    "rarity": "uncommon",
+    "shape": "twoByFour",
+    "source": "sample-07-rare-frostpine-recurve-source.webp",
+    "alphaRaw": "sample-07-rare-frostpine-recurve-alpha-raw.webp",
+    "preview": "sample-07-rare-frostpine-recurve-preview.webp",
+    "sourceWidth": 887,
+    "sourceHeight": 1774,
+    "width": 335,
+    "height": 1763,
+    "bbox": {
+      "left": 262,
+      "top": 6,
+      "width": 335,
+      "height": 1763
+    }
+  },
+  {
+    "slug": "sample-08-rare-emberhorn-composite",
+    "name": "燼角複合弓",
+    "rarity": "uncommon",
+    "shape": "twoByThree",
+    "source": "sample-08-rare-emberhorn-composite-source.webp",
+    "alphaRaw": "sample-08-rare-emberhorn-composite-alpha-raw.webp",
+    "preview": "sample-08-rare-emberhorn-composite-preview.webp",
+    "sourceWidth": 1024,
+    "sourceHeight": 1536,
+    "width": 387,
+    "height": 1492,
+    "bbox": {
+      "left": 291,
+      "top": 14,
+      "width": 387,
+      "height": 1492
+    }
+  },
+  {
+    "slug": "sample-09-rare-venomroot-serpent-bow",
+    "name": "毒根蛇紋弓",
+    "rarity": "uncommon",
+    "shape": "twoByFour",
+    "source": "sample-09-rare-venomroot-serpent-bow-source.webp",
+    "alphaRaw": "sample-09-rare-venomroot-serpent-bow-alpha-raw.webp",
+    "preview": "sample-09-rare-venomroot-serpent-bow-preview.webp",
+    "sourceWidth": 887,
+    "sourceHeight": 1774,
+    "width": 322,
+    "height": 1751,
+    "bbox": {
+      "left": 275,
+      "top": 11,
+      "width": 322,
+      "height": 1751
+    }
+  },
+  {
+    "slug": "sample-10-rare-moonlit-silver-longbow",
+    "name": "月銀長弓",
+    "rarity": "uncommon",
+    "shape": "twoByFour",
+    "source": "sample-10-rare-moonlit-silver-longbow-source.webp",
+    "alphaRaw": "sample-10-rare-moonlit-silver-longbow-alpha-raw.webp",
+    "preview": "sample-10-rare-moonlit-silver-longbow-preview.webp",
+    "sourceWidth": 887,
+    "sourceHeight": 1774,
+    "width": 360,
+    "height": 1773,
+    "bbox": {
+      "left": 243,
+      "top": 0,
+      "width": 360,
+      "height": 1773
+    }
+  },
+  {
+    "slug": "sample-11-elite-dragonbone-greatbow",
+    "name": "龍骨巨弓",
+    "rarity": "elite",
+    "shape": "threeByFour",
+    "source": "sample-11-elite-dragonbone-greatbow-source.webp",
+    "alphaRaw": "sample-11-elite-dragonbone-greatbow-alpha-raw.webp",
+    "preview": "sample-11-elite-dragonbone-greatbow-preview.webp",
+    "sourceWidth": 1448,
+    "sourceHeight": 1086,
+    "width": 398,
+    "height": 1086,
+    "bbox": {
+      "left": 491,
+      "top": 0,
+      "width": 398,
+      "height": 1086
+    }
+  },
+  {
+    "slug": "sample-12-elite-shadowglass-eclipse-bow",
+    "name": "影玻蝕月弓",
+    "rarity": "elite",
+    "shape": "twoByFour",
+    "source": "sample-12-elite-shadowglass-eclipse-bow-source.webp",
+    "alphaRaw": "sample-12-elite-shadowglass-eclipse-bow-alpha-raw.webp",
+    "preview": "sample-12-elite-shadowglass-eclipse-bow-preview.webp",
+    "sourceWidth": 887,
+    "sourceHeight": 1774,
+    "width": 346,
+    "height": 1728,
+    "bbox": {
+      "left": 271,
+      "top": 11,
+      "width": 346,
+      "height": 1728
+    }
+  },
+  {
+    "slug": "sample-13-elite-thunderbranch-storm-bow",
+    "name": "雷枝風暴弓",
+    "rarity": "elite",
+    "shape": "twoByFour",
+    "source": "sample-13-elite-thunderbranch-storm-bow-source.webp",
+    "alphaRaw": "sample-13-elite-thunderbranch-storm-bow-alpha-raw.webp",
+    "preview": "sample-13-elite-thunderbranch-storm-bow-preview.webp",
+    "sourceWidth": 887,
+    "sourceHeight": 1774,
+    "width": 385,
+    "height": 1753,
+    "bbox": {
+      "left": 234,
+      "top": 10,
+      "width": 385,
+      "height": 1753
+    }
+  },
+  {
+    "slug": "sample-14-elite-saintwood-sunrelic-bow",
+    "name": "聖木日輪弓",
+    "rarity": "elite",
+    "shape": "twoByFour",
+    "source": "sample-14-elite-saintwood-sunrelic-bow-source.webp",
+    "alphaRaw": "sample-14-elite-saintwood-sunrelic-bow-alpha-raw.webp",
+    "preview": "sample-14-elite-saintwood-sunrelic-bow-preview.webp",
+    "sourceWidth": 887,
+    "sourceHeight": 1774,
+    "width": 365,
+    "height": 1758,
+    "bbox": {
+      "left": 231,
+      "top": 3,
+      "width": 365,
+      "height": 1758
+    }
+  },
+  {
+    "slug": "sample-15-elite-bloodthorn-soulbow",
+    "name": "血棘魂弓",
+    "rarity": "elite",
+    "shape": "threeByFour",
+    "source": "sample-15-elite-bloodthorn-soulbow-source.webp",
+    "alphaRaw": "sample-15-elite-bloodthorn-soulbow-alpha-raw.webp",
+    "preview": "sample-15-elite-bloodthorn-soulbow-preview.webp",
+    "sourceWidth": 1448,
+    "sourceHeight": 1086,
+    "width": 350,
+    "height": 1086,
+    "bbox": {
+      "left": 526,
+      "top": 0,
+      "width": 350,
+      "height": 1086
+    }
+  }
+]

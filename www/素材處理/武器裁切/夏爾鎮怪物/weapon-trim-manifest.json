@@ -1,0 +1,46 @@
+{
+  "generatedAt": "2026-05-30T16:06:13.804Z",
+  "options": {
+    "output": "素材處理/武器裁切/夏爾鎮怪物",
+    "padding": 4,
+    "alphaThreshold": 16,
+    "bgThreshold": 24,
+    "edgePercentile": 0.004,
+    "transparentBg": true,
+    "dryRun": false,
+    "all": false,
+    "input": "場景/夏爾鎮/怪物"
+  },
+  "count": 1,
+  "records": [
+    {
+      "input": "C:\\Users\\derek\\OneDrive\\桌面\\饕餮乾坤袋 吞噬亂鬥\\場景\\夏爾鎮\\怪物\\菁英冒險者\\菁英冒險者 武器.png",
+      "output": "C:\\Users\\derek\\OneDrive\\桌面\\饕餮乾坤袋 吞噬亂鬥\\素材處理\\武器裁切\\夏爾鎮怪物\\菁英冒險者\\菁英冒險者 武器.trim.png",
+      "originalSize": {
+        "width": 1024,
+        "height": 1536
+      },
+      "bbox": {
+        "left": 218,
+        "top": 66,
+        "right": 751,
+        "bottom": 1461,
+        "width": 534,
+        "height": 1396
+      },
+      "contentPixels": 217267,
+      "background": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 0,
+        "transparent": true
+      },
+      "warnings": [],
+      "outputSize": {
+        "width": 534,
+        "height": 1396
+      }
+    }
+  ]
+}

@@ -1,0 +1,2079 @@
+[
+  {
+    "id": "hypatiaPeasantWarScythe",
+    "cls": "polearm",
+    "size": "3x4",
+    "cellCount": 8,
+    "img": "491x1933",
+    "rendered": "79x312@81,4",
+    "low": "0,0:0/0 2,0:0/0 0,1:0/0 2,1:0/0 2,2:0/0 2,3:0/0",
+    "veryLowCount": 6,
+    "minCoverage": 0,
+    "cellReports": [
+      {
+        "x": 0,
+        "y": 0,
+        "coverage": 0,
+        "meanAlpha": 0,
+        "maxA": 0
+      },
+      {
+        "x": 1,
+        "y": 0,
+        "coverage": 0.2364,
+        "meanAlpha": 0.2145,
+        "maxA": 255
+      },
+      {
+        "x": 2,
+        "y": 0,
+        "coverage": 0,
+        "meanAlpha": 0,
+        "maxA": 0
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "coverage": 0,
+        "meanAlpha": 0,
+        "maxA": 0
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "coverage": 0.1116,
+        "meanAlpha": 0.1013,
+        "maxA": 255
+      },
+      {
+        "x": 2,
+        "y": 1,
+        "coverage": 0,
+        "meanAlpha": 0,
+        "maxA": 0
+      },
+      {
+        "x": 2,
+        "y": 2,
+        "coverage": 0,
+        "meanAlpha": 0,
+        "maxA": 0
+      },
+      {
+        "x": 2,
+        "y": 3,
+        "coverage": 0,
+        "meanAlpha": 0,
+        "maxA": 0
+      }
+    ]
+  },
+  {
+    "id": "hypatiaRusthookFieldScythe",
+    "cls": "polearm",
+    "size": "3x4",
+    "cellCount": 8,
+    "img": "491x1933",
+    "rendered": "79x312@81,4",
+    "low": "0,0:0/0 2,0:0/0 0,1:0/0 2,1:0/0 2,2:0/0 2,3:0/0",
+    "veryLowCount": 6,
+    "minCoverage": 0,
+    "cellReports": [
+      {
+        "x": 0,
+        "y": 0,
+        "coverage": 0,
+        "meanAlpha": 0,
+        "maxA": 0
+      },
+      {
+        "x": 1,
+        "y": 0,
+        "coverage": 0.2364,
+        "meanAlpha": 0.2145,
+        "maxA": 255
+      },
+      {
+        "x": 2,
+        "y": 0,
+        "coverage": 0,
+        "meanAlpha": 0,
+        "maxA": 0
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "coverage": 0,
+        "meanAlpha": 0,
+        "maxA": 0
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "coverage": 0.1116,
+        "meanAlpha": 0.1013,
+        "maxA": 255
+      },
+      {
+        "x": 2,
+        "y": 1,
+        "coverage": 0,
+        "meanAlpha": 0,
+        "maxA": 0
+      },
+      {
+        "x": 2,
+        "y": 2,
+        "coverage": 0,
+        "meanAlpha": 0,
+        "maxA": 0
+      },
+      {
+        "x": 2,
+        "y": 3,
+        "coverage": 0,
+        "meanAlpha": 0,
+        "maxA": 0
+      }
+    ]
+  },
+  {
+    "id": "hypatiaBarbedArmorbreakerHalberd",
+    "cls": "polearm",
+    "size": "3x4",
+    "cellCount": 8,
+    "img": "495x1960",
+    "rendered": "79x312@81,4",
+    "low": "0,0:0/0 2,0:0/0 0,1:0/0 2,1:0/0",
+    "veryLowCount": 4,
+    "minCoverage": 0,
+    "cellReports": [
+      {
+        "x": 0,
+        "y": 0,
+        "coverage": 0,
+        "meanAlpha": 0,
+        "maxA": 0
+      },
+      {
+        "x": 1,
+        "y": 0,
+        "coverage": 0.2933,
+        "meanAlpha": 0.2753,
+        "maxA": 255
+      },
+      {
+        "x": 2,
+        "y": 0,
+        "coverage": 0,
+        "meanAlpha": 0,
+        "maxA": 0
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "coverage": 0,
+        "meanAlpha": 0,
+        "maxA": 0
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "coverage": 0.1916,
+        "meanAlpha": 0.1775,
+        "maxA": 255
+      },
+      {
+        "x": 2,
+        "y": 1,
+        "coverage": 0,
+        "meanAlpha": 0,
+        "maxA": 0
+      },
+      {
+        "x": 1,
+        "y": 2,
+        "coverage": 0.1164,
+        "meanAlpha": 0.1049,
+        "maxA": 255
+      },
+      {
+        "x": 1,
+        "y": 3,
+        "coverage": 0.1045,
+        "meanAlpha": 0.0951,
+        "maxA": 255
+      }
+    ]
+  },
+  {
+    "id": "hypatiaMoonCrescentHalberd",
+    "cls": "polearm",
+    "size": "3x4",
+    "cellCount": 8,
+    "img": "392x1983",
+    "rendered": "62x312@89,4",
+    "low": "0,0:0/0 2,0:0/0 0,1:0/0 2,1:0/0",
+    "veryLowCount": 4,
+    "minCoverage": 0,
+    "cellReports": [
+      {
+        "x": 0,
+        "y": 0,
+        "coverage": 0,
+        "meanAlpha": 0,
+        "maxA": 0
+      },
+      {
+        "x": 1,
+        "y": 0,
+        "coverage": 0.2406,
+        "meanAlpha": 0.2211,
+        "maxA": 255
+      },
+      {
+        "x": 2,
+        "y": 0,
+        "coverage": 0,
+        "meanAlpha": 0,
+        "maxA": 0
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "coverage": 0,
+        "meanAlpha": 0,
+        "maxA": 0
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "coverage": 0.1267,
+        "meanAlpha": 0.1087,
+        "maxA": 255
+      },
+      {
+        "x": 2,
+        "y": 1,
+        "coverage": 0,
+        "meanAlpha": 0,
+        "maxA": 0
+      },
+      {
+        "x": 1,
+        "y": 2,
+        "coverage": 0.1078,
+        "meanAlpha": 0.0946,
+        "maxA": 255
+      },
+      {
+        "x": 1,
+        "y": 3,
+        "coverage": 0.0891,
+        "meanAlpha": 0.0765,
+        "maxA": 255
+      }
+    ]
+  },
+  {
+    "id": "hypatiaThundercoreMace",
+    "cls": "blunt",
+    "size": "3x3",
+    "cellCount": 7,
+    "img": "514x1467",
+    "rendered": "81x232@80,4",
+    "low": "0,0:0/0 2,0:0/0 0,1:0/0 2,1:0/0",
+    "veryLowCount": 4,
+    "minCoverage": 0,
+    "cellReports": [
+      {
+        "x": 0,
+        "y": 0,
+        "coverage": 0,
+        "meanAlpha": 0,
+        "maxA": 0
+      },
+      {
+        "x": 1,
+        "y": 0,
+        "coverage": 0.5256,
+        "meanAlpha": 0.5118,
+        "maxA": 255
+      },
+      {
+        "x": 2,
+        "y": 0,
+        "coverage": 0,
+        "meanAlpha": 0,
+        "maxA": 0
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "coverage": 0,
+        "meanAlpha": 0,
+        "maxA": 0
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "coverage": 0.2092,
+        "meanAlpha": 0.1966,
+        "maxA": 255
+      },
+      {
+        "x": 2,
+        "y": 1,
+        "coverage": 0,
+        "meanAlpha": 0,
+        "maxA": 0
+      },
+      {
+        "x": 1,
+        "y": 2,
+        "coverage": 0.1992,
+        "meanAlpha": 0.1888,
+        "maxA": 255
+      }
+    ]
+  },
+  {
+    "id": "hypatiaEchoBellHammer",
+    "cls": "blunt",
+    "size": "3x3",
+    "cellCount": 7,
+    "img": "558x1475",
+    "rendered": "88x232@76,4",
+    "low": "0,0:0.0008/116 2,0:0.0006/103 0,1:0/0 2,1:0/0",
+    "veryLowCount": 4,
+    "minCoverage": 0,
+    "cellReports": [
+      {
+        "x": 0,
+        "y": 0,
+        "coverage": 0.0008,
+        "meanAlpha": 0.0003,
+        "maxA": 116
+      },
+      {
+        "x": 1,
+        "y": 0,
+        "coverage": 0.582,
+        "meanAlpha": 0.5633,
+        "maxA": 255
+      },
+      {
+        "x": 2,
+        "y": 0,
+        "coverage": 0.0006,
+        "meanAlpha": 0.0002,
+        "maxA": 103
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "coverage": 0,
+        "meanAlpha": 0,
+        "maxA": 0
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "coverage": 0.2245,
+        "meanAlpha": 0.2095,
+        "maxA": 255
+      },
+      {
+        "x": 2,
+        "y": 1,
+        "coverage": 0,
+        "meanAlpha": 0,
+        "maxA": 0
+      },
+      {
+        "x": 1,
+        "y": 2,
+        "coverage": 0.1509,
+        "meanAlpha": 0.1398,
+        "maxA": 255
+      }
+    ]
+  },
+  {
+    "id": "hypatiaBloodcopperRitualMace",
+    "cls": "blunt",
+    "size": "3x3",
+    "cellCount": 7,
+    "img": "547x1441",
+    "rendered": "88x232@76,4",
+    "low": "0,0:0.0002/48 2,0:0.0002/77 0,1:0/0 2,1:0/0",
+    "veryLowCount": 4,
+    "minCoverage": 0,
+    "cellReports": [
+      {
+        "x": 0,
+        "y": 0,
+        "coverage": 0.0002,
+        "meanAlpha": 0,
+        "maxA": 48
+      },
+      {
+        "x": 1,
+        "y": 0,
+        "coverage": 0.5364,
+        "meanAlpha": 0.5238,
+        "maxA": 255
+      },
+      {
+        "x": 2,
+        "y": 0,
+        "coverage": 0.0002,
+        "meanAlpha": 0.0001,
+        "maxA": 77
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "coverage": 0,
+        "meanAlpha": 0,
+        "maxA": 0
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "coverage": 0.2516,
+        "meanAlpha": 0.2404,
+        "maxA": 255
+      },
+      {
+        "x": 2,
+        "y": 1,
+        "coverage": 0,
+        "meanAlpha": 0,
+        "maxA": 0
+      },
+      {
+        "x": 1,
+        "y": 2,
+        "coverage": 0.2034,
+        "meanAlpha": 0.1947,
+        "maxA": 255
+      }
+    ]
+  },
+  {
+    "id": "hypatiaStyxSoulreaperScythe",
+    "cls": "polearm",
+    "size": "3x4",
+    "cellCount": 8,
+    "img": "735x1774",
+    "rendered": "129x312@56,4",
+    "low": "2,1:0.0013/255 2,2:0/0 2,3:0/3",
+    "veryLowCount": 3,
+    "minCoverage": 0,
+    "cellReports": [
+      {
+        "x": 0,
+        "y": 0,
+        "coverage": 0.0355,
+        "meanAlpha": 0.0319,
+        "maxA": 255
+      },
+      {
+        "x": 1,
+        "y": 0,
+        "coverage": 0.3502,
+        "meanAlpha": 0.3163,
+        "maxA": 255
+      },
+      {
+        "x": 2,
+        "y": 0,
+        "coverage": 0.0625,
+        "meanAlpha": 0.0546,
+        "maxA": 255
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "coverage": 0.0397,
+        "meanAlpha": 0.0338,
+        "maxA": 255
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "coverage": 0.1114,
+        "meanAlpha": 0.0987,
+        "maxA": 255
+      },
+      {
+        "x": 2,
+        "y": 1,
+        "coverage": 0.0013,
+        "meanAlpha": 0.0007,
+        "maxA": 255
+      },
+      {
+        "x": 2,
+        "y": 2,
+        "coverage": 0,
+        "meanAlpha": 0,
+        "maxA": 0
+      },
+      {
+        "x": 2,
+        "y": 3,
+        "coverage": 0,
+        "meanAlpha": 0,
+        "maxA": 3
+      }
+    ]
+  },
+  {
+    "id": "hypatiaAshenMoonWarScythe",
+    "cls": "polearm",
+    "size": "3x4",
+    "cellCount": 8,
+    "img": "735x1774",
+    "rendered": "129x312@56,4",
+    "low": "2,1:0.0013/255 2,2:0/0 2,3:0/3",
+    "veryLowCount": 3,
+    "minCoverage": 0,
+    "cellReports": [
+      {
+        "x": 0,
+        "y": 0,
+        "coverage": 0.0355,
+        "meanAlpha": 0.0319,
+        "maxA": 255
+      },
+      {
+        "x": 1,
+        "y": 0,
+        "coverage": 0.3502,
+        "meanAlpha": 0.3163,
+        "maxA": 255
+      },
+      {
+        "x": 2,
+        "y": 0,
+        "coverage": 0.0625,
+        "meanAlpha": 0.0546,
+        "maxA": 255
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "coverage": 0.0397,
+        "meanAlpha": 0.0338,
+        "maxA": 255
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "coverage": 0.1114,
+        "meanAlpha": 0.0987,
+        "maxA": 255
+      },
+      {
+        "x": 2,
+        "y": 1,
+        "coverage": 0.0013,
+        "meanAlpha": 0.0007,
+        "maxA": 255
+      },
+      {
+        "x": 2,
+        "y": 2,
+        "coverage": 0,
+        "meanAlpha": 0,
+        "maxA": 0
+      },
+      {
+        "x": 2,
+        "y": 3,
+        "coverage": 0,
+        "meanAlpha": 0,
+        "maxA": 3
+      }
+    ]
+  },
+  {
+    "id": "rothernWeapon",
+    "cls": "polearm",
+    "size": "3x4",
+    "cellCount": 6,
+    "img": "262x1431",
+    "rendered": "57x312@92,4",
+    "low": "0,1:0/0 2,1:0/0",
+    "veryLowCount": 2,
+    "minCoverage": 0,
+    "cellReports": [
+      {
+        "x": 1,
+        "y": 0,
+        "coverage": 0.43,
+        "meanAlpha": 0.3754,
+        "maxA": 255
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "coverage": 0,
+        "meanAlpha": 0,
+        "maxA": 0
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "coverage": 0.4769,
+        "meanAlpha": 0.433,
+        "maxA": 255
+      },
+      {
+        "x": 2,
+        "y": 1,
+        "coverage": 0,
+        "meanAlpha": 0,
+        "maxA": 0
+      },
+      {
+        "x": 1,
+        "y": 2,
+        "coverage": 0.1992,
+        "meanAlpha": 0.1755,
+        "maxA": 255
+      },
+      {
+        "x": 1,
+        "y": 3,
+        "coverage": 0.1945,
+        "meanAlpha": 0.1713,
+        "maxA": 255
+      }
+    ]
+  },
+  {
+    "id": "hypatiaThunderDragonspineGlaive",
+    "cls": "polearm",
+    "size": "3x4",
+    "cellCount": 6,
+    "img": "368x1952",
+    "rendered": "59x312@91,4",
+    "low": "0,0:0/0 0,1:0/0",
+    "veryLowCount": 2,
+    "minCoverage": 0,
+    "cellReports": [
+      {
+        "x": 0,
+        "y": 0,
+        "coverage": 0,
+        "meanAlpha": 0,
+        "maxA": 0
+      },
+      {
+        "x": 1,
+        "y": 0,
+        "coverage": 0.2297,
+        "meanAlpha": 0.2169,
+        "maxA": 255
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "coverage": 0,
+        "meanAlpha": 0,
+        "maxA": 0
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "coverage": 0.2995,
+        "meanAlpha": 0.2739,
+        "maxA": 255
+      },
+      {
+        "x": 1,
+        "y": 2,
+        "coverage": 0.1153,
+        "meanAlpha": 0.1027,
+        "maxA": 255
+      },
+      {
+        "x": 1,
+        "y": 3,
+        "coverage": 0.1066,
+        "meanAlpha": 0.0969,
+        "maxA": 255
+      }
+    ]
+  },
+  {
+    "id": "hypatiaIronHookSpear",
+    "cls": "polearm",
+    "size": "3x4",
+    "cellCount": 6,
+    "img": "191x1969",
+    "rendered": "30x312@105,4",
+    "low": "2,0:0/0 2,1:0/0",
+    "veryLowCount": 2,
+    "minCoverage": 0,
+    "cellReports": [
+      {
+        "x": 1,
+        "y": 0,
+        "coverage": 0.1172,
+        "meanAlpha": 0.1057,
+        "maxA": 255
+      },
+      {
+        "x": 2,
+        "y": 0,
+        "coverage": 0,
+        "meanAlpha": 0,
+        "maxA": 0
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "coverage": 0.1138,
+        "meanAlpha": 0.1034,
+        "maxA": 255
+      },
+      {
+        "x": 2,
+        "y": 1,
+        "coverage": 0,
+        "meanAlpha": 0,
+        "maxA": 0
+      },
+      {
+        "x": 1,
+        "y": 2,
+        "coverage": 0.1153,
+        "meanAlpha": 0.1057,
+        "maxA": 255
+      },
+      {
+        "x": 1,
+        "y": 3,
+        "coverage": 0.1053,
+        "meanAlpha": 0.0981,
+        "maxA": 255
+      }
+    ]
+  },
+  {
+    "id": "hypatiaGuardMiniHalberd",
+    "cls": "polearm",
+    "size": "3x4",
+    "cellCount": 6,
+    "img": "315x1971",
+    "rendered": "50x312@95,4",
+    "low": "0,0:0/0 0,1:0/0",
+    "veryLowCount": 2,
+    "minCoverage": 0,
+    "cellReports": [
+      {
+        "x": 0,
+        "y": 0,
+        "coverage": 0,
+        "meanAlpha": 0,
+        "maxA": 0
+      },
+      {
+        "x": 1,
+        "y": 0,
+        "coverage": 0.1842,
+        "meanAlpha": 0.1679,
+        "maxA": 255
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "coverage": 0,
+        "meanAlpha": 0,
+        "maxA": 0
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "coverage": 0.1033,
+        "meanAlpha": 0.0911,
+        "maxA": 255
+      },
+      {
+        "x": 1,
+        "y": 2,
+        "coverage": 0.1031,
+        "meanAlpha": 0.0919,
+        "maxA": 255
+      },
+      {
+        "x": 1,
+        "y": 3,
+        "coverage": 0.1008,
+        "meanAlpha": 0.0917,
+        "maxA": 255
+      }
+    ]
+  },
+  {
+    "id": "hypatiaFrostfangTrident",
+    "cls": "polearm",
+    "size": "3x4",
+    "cellCount": 6,
+    "img": "346x1968",
+    "rendered": "55x312@93,4",
+    "low": "0,0:0/0 2,0:0/0",
+    "veryLowCount": 2,
+    "minCoverage": 0,
+    "cellReports": [
+      {
+        "x": 0,
+        "y": 0,
+        "coverage": 0,
+        "meanAlpha": 0,
+        "maxA": 0
+      },
+      {
+        "x": 1,
+        "y": 0,
+        "coverage": 0.2159,
+        "meanAlpha": 0.1907,
+        "maxA": 255
+      },
+      {
+        "x": 2,
+        "y": 0,
+        "coverage": 0,
+        "meanAlpha": 0,
+        "maxA": 0
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "coverage": 0.1555,
+        "meanAlpha": 0.1408,
+        "maxA": 255
+      },
+      {
+        "x": 1,
+        "y": 2,
+        "coverage": 0.1133,
+        "meanAlpha": 0.0994,
+        "maxA": 255
+      },
+      {
+        "x": 1,
+        "y": 3,
+        "coverage": 0.1092,
+        "meanAlpha": 0.1003,
+        "maxA": 255
+      }
+    ]
+  },
+  {
+    "id": "hypatiaEmberPikeAxe",
+    "cls": "polearm",
+    "size": "3x4",
+    "cellCount": 6,
+    "img": "322x1980",
+    "rendered": "51x312@95,4",
+    "low": "0,0:0/0 0,1:0/0",
+    "veryLowCount": 2,
+    "minCoverage": 0,
+    "cellReports": [
+      {
+        "x": 0,
+        "y": 0,
+        "coverage": 0,
+        "meanAlpha": 0,
+        "maxA": 0
+      },
+      {
+        "x": 1,
+        "y": 0,
+        "coverage": 0.1617,
+        "meanAlpha": 0.1455,
+        "maxA": 255
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "coverage": 0,
+        "meanAlpha": 0,
+        "maxA": 0
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "coverage": 0.2341,
+        "meanAlpha": 0.2173,
+        "maxA": 255
+      },
+      {
+        "x": 1,
+        "y": 2,
+        "coverage": 0.1212,
+        "meanAlpha": 0.1076,
+        "maxA": 255
+      },
+      {
+        "x": 1,
+        "y": 3,
+        "coverage": 0.1064,
+        "meanAlpha": 0.0978,
+        "maxA": 255
+      }
+    ]
+  },
+  {
+    "id": "hypatiaCinderCleaverPike",
+    "cls": "polearm",
+    "size": "3x4",
+    "cellCount": 6,
+    "img": "322x1980",
+    "rendered": "51x312@95,4",
+    "low": "0,0:0/0 0,1:0/0",
+    "veryLowCount": 2,
+    "minCoverage": 0,
+    "cellReports": [
+      {
+        "x": 0,
+        "y": 0,
+        "coverage": 0,
+        "meanAlpha": 0,
+        "maxA": 0
+      },
+      {
+        "x": 1,
+        "y": 0,
+        "coverage": 0.1617,
+        "meanAlpha": 0.1455,
+        "maxA": 255
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "coverage": 0,
+        "meanAlpha": 0,
+        "maxA": 0
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "coverage": 0.2341,
+        "meanAlpha": 0.2173,
+        "maxA": 255
+      },
+      {
+        "x": 1,
+        "y": 2,
+        "coverage": 0.1212,
+        "meanAlpha": 0.1076,
+        "maxA": 255
+      },
+      {
+        "x": 1,
+        "y": 3,
+        "coverage": 0.1064,
+        "meanAlpha": 0.0978,
+        "maxA": 255
+      }
+    ]
+  },
+  {
+    "id": "hypatiaBogVenomHookGlaive",
+    "cls": "polearm",
+    "size": "3x4",
+    "cellCount": 6,
+    "img": "496x1968",
+    "rendered": "79x312@81,4",
+    "low": "2,0:0/0 2,1:0/0",
+    "veryLowCount": 2,
+    "minCoverage": 0,
+    "cellReports": [
+      {
+        "x": 1,
+        "y": 0,
+        "coverage": 0.3117,
+        "meanAlpha": 0.2888,
+        "maxA": 255
+      },
+      {
+        "x": 2,
+        "y": 0,
+        "coverage": 0,
+        "meanAlpha": 0,
+        "maxA": 0
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "coverage": 0.1681,
+        "meanAlpha": 0.1535,
+        "maxA": 255
+      },
+      {
+        "x": 2,
+        "y": 1,
+        "coverage": 0,
+        "meanAlpha": 0,
+        "maxA": 0
+      },
+      {
+        "x": 1,
+        "y": 2,
+        "coverage": 0.1139,
+        "meanAlpha": 0.1033,
+        "maxA": 255
+      },
+      {
+        "x": 1,
+        "y": 3,
+        "coverage": 0.1119,
+        "meanAlpha": 0.1017,
+        "maxA": 255
+      }
+    ]
+  },
+  {
+    "id": "hypatiaGraveBillhookGlaive",
+    "cls": "polearm",
+    "size": "3x4",
+    "cellCount": 6,
+    "img": "496x1968",
+    "rendered": "79x312@81,4",
+    "low": "2,0:0/0 2,1:0/0",
+    "veryLowCount": 2,
+    "minCoverage": 0,
+    "cellReports": [
+      {
+        "x": 1,
+        "y": 0,
+        "coverage": 0.3117,
+        "meanAlpha": 0.2888,
+        "maxA": 255
+      },
+      {
+        "x": 2,
+        "y": 0,
+        "coverage": 0,
+        "meanAlpha": 0,
+        "maxA": 0
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "coverage": 0.1681,
+        "meanAlpha": 0.1535,
+        "maxA": 255
+      },
+      {
+        "x": 2,
+        "y": 1,
+        "coverage": 0,
+        "meanAlpha": 0,
+        "maxA": 0
+      },
+      {
+        "x": 1,
+        "y": 2,
+        "coverage": 0.1139,
+        "meanAlpha": 0.1033,
+        "maxA": 255
+      },
+      {
+        "x": 1,
+        "y": 3,
+        "coverage": 0.1119,
+        "meanAlpha": 0.1017,
+        "maxA": 255
+      }
+    ]
+  },
+  {
+    "id": "hypatiaSunwheelJudgmentSpear",
+    "cls": "polearm",
+    "size": "3x4",
+    "cellCount": 6,
+    "img": "420x1774",
+    "rendered": "74x312@83,4",
+    "low": "0,1:0/0 2,1:0/0",
+    "veryLowCount": 2,
+    "minCoverage": 0,
+    "cellReports": [
+      {
+        "x": 1,
+        "y": 0,
+        "coverage": 0.1433,
+        "meanAlpha": 0.1334,
+        "maxA": 255
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "coverage": 0,
+        "meanAlpha": 0,
+        "maxA": 0
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "coverage": 0.3563,
+        "meanAlpha": 0.3236,
+        "maxA": 255
+      },
+      {
+        "x": 2,
+        "y": 1,
+        "coverage": 0,
+        "meanAlpha": 0,
+        "maxA": 0
+      },
+      {
+        "x": 1,
+        "y": 2,
+        "coverage": 0.1,
+        "meanAlpha": 0.0834,
+        "maxA": 255
+      },
+      {
+        "x": 1,
+        "y": 3,
+        "coverage": 0.1013,
+        "meanAlpha": 0.089,
+        "maxA": 255
+      }
+    ]
+  },
+  {
+    "id": "hypatiaArmorbreakerWarhammer",
+    "cls": "blunt",
+    "size": "3x4",
+    "cellCount": 8,
+    "img": "788x1684",
+    "rendered": "146x312@47,4",
+    "low": "0,1:0/0 2,1:0/0",
+    "veryLowCount": 2,
+    "minCoverage": 0,
+    "cellReports": [
+      {
+        "x": 0,
+        "y": 0,
+        "coverage": 0.2675,
+        "meanAlpha": 0.2605,
+        "maxA": 255
+      },
+      {
+        "x": 1,
+        "y": 0,
+        "coverage": 0.657,
+        "meanAlpha": 0.6452,
+        "maxA": 255
+      },
+      {
+        "x": 2,
+        "y": 0,
+        "coverage": 0.0708,
+        "meanAlpha": 0.067,
+        "maxA": 255
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "coverage": 0,
+        "meanAlpha": 0,
+        "maxA": 0
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "coverage": 0.2227,
+        "meanAlpha": 0.2122,
+        "maxA": 255
+      },
+      {
+        "x": 2,
+        "y": 1,
+        "coverage": 0,
+        "meanAlpha": 0,
+        "maxA": 0
+      },
+      {
+        "x": 1,
+        "y": 2,
+        "coverage": 0.2272,
+        "meanAlpha": 0.2153,
+        "maxA": 255
+      },
+      {
+        "x": 1,
+        "y": 3,
+        "coverage": 0.222,
+        "meanAlpha": 0.2125,
+        "maxA": 255
+      }
+    ]
+  },
+  {
+    "id": "hypatiaCogwheelBonecrusher",
+    "cls": "blunt",
+    "size": "3x3",
+    "cellCount": 7,
+    "img": "613x1466",
+    "rendered": "97x232@72,4",
+    "low": "0,0:0.0052/255 2,0:0.0098/255 0,1:0/0 2,1:0/0",
+    "veryLowCount": 2,
+    "minCoverage": 0,
+    "cellReports": [
+      {
+        "x": 0,
+        "y": 0,
+        "coverage": 0.0052,
+        "meanAlpha": 0.0039,
+        "maxA": 255
+      },
+      {
+        "x": 1,
+        "y": 0,
+        "coverage": 0.6864,
+        "meanAlpha": 0.6707,
+        "maxA": 255
+      },
+      {
+        "x": 2,
+        "y": 0,
+        "coverage": 0.0098,
+        "meanAlpha": 0.0082,
+        "maxA": 255
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "coverage": 0,
+        "meanAlpha": 0,
+        "maxA": 0
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "coverage": 0.3256,
+        "meanAlpha": 0.31,
+        "maxA": 255
+      },
+      {
+        "x": 2,
+        "y": 1,
+        "coverage": 0,
+        "meanAlpha": 0,
+        "maxA": 0
+      },
+      {
+        "x": 1,
+        "y": 2,
+        "coverage": 0.2148,
+        "meanAlpha": 0.2033,
+        "maxA": 255
+      }
+    ]
+  },
+  {
+    "id": "orcWeapon",
+    "cls": "blunt",
+    "size": "3x4",
+    "cellCount": 8,
+    "img": "457x1430",
+    "rendered": "100x312@70,4",
+    "low": "0,1:0.0023/255 2,1:0.0019/255",
+    "veryLowCount": 2,
+    "minCoverage": 0.0019,
+    "cellReports": [
+      {
+        "x": 0,
+        "y": 0,
+        "coverage": 0.015,
+        "meanAlpha": 0.0111,
+        "maxA": 255
+      },
+      {
+        "x": 1,
+        "y": 0,
+        "coverage": 0.6297,
+        "meanAlpha": 0.4743,
+        "maxA": 255
+      },
+      {
+        "x": 2,
+        "y": 0,
+        "coverage": 0.013,
+        "meanAlpha": 0.0091,
+        "maxA": 255
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "coverage": 0.0023,
+        "meanAlpha": 0.0016,
+        "maxA": 255
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "coverage": 0.3436,
+        "meanAlpha": 0.2274,
+        "maxA": 255
+      },
+      {
+        "x": 2,
+        "y": 1,
+        "coverage": 0.0019,
+        "meanAlpha": 0.0012,
+        "maxA": 255
+      },
+      {
+        "x": 1,
+        "y": 2,
+        "coverage": 0.2456,
+        "meanAlpha": 0.1716,
+        "maxA": 255
+      },
+      {
+        "x": 1,
+        "y": 3,
+        "coverage": 0.195,
+        "meanAlpha": 0.1372,
+        "maxA": 255
+      }
+    ]
+  },
+  {
+    "id": "goatmanAxe",
+    "cls": "polearm",
+    "size": "3x4",
+    "cellCount": 6,
+    "img": "928x1351",
+    "rendered": "214x312@13,4",
+    "low": "1,3:0/0",
+    "veryLowCount": 1,
+    "minCoverage": 0,
+    "cellReports": [
+      {
+        "x": 1,
+        "y": 0,
+        "coverage": 0.3397,
+        "meanAlpha": 0.3077,
+        "maxA": 255
+      },
+      {
+        "x": 2,
+        "y": 0,
+        "coverage": 0.4903,
+        "meanAlpha": 0.4557,
+        "maxA": 255
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "coverage": 0.3734,
+        "meanAlpha": 0.333,
+        "maxA": 255
+      },
+      {
+        "x": 2,
+        "y": 1,
+        "coverage": 0.3366,
+        "meanAlpha": 0.3263,
+        "maxA": 255
+      },
+      {
+        "x": 1,
+        "y": 2,
+        "coverage": 0.0895,
+        "meanAlpha": 0.0797,
+        "maxA": 255
+      },
+      {
+        "x": 1,
+        "y": 3,
+        "coverage": 0,
+        "meanAlpha": 0,
+        "maxA": 0
+      }
+    ]
+  },
+  {
+    "id": "hypatiaVoidAnvilStarcrusher",
+    "cls": "blunt",
+    "size": "3x4",
+    "cellCount": 8,
+    "img": "880x1548",
+    "rendered": "177x312@32,4",
+    "low": "2,1:0/0",
+    "veryLowCount": 1,
+    "minCoverage": 0,
+    "cellReports": [
+      {
+        "x": 0,
+        "y": 0,
+        "coverage": 0.4275,
+        "meanAlpha": 0.3834,
+        "maxA": 255
+      },
+      {
+        "x": 1,
+        "y": 0,
+        "coverage": 0.7156,
+        "meanAlpha": 0.6739,
+        "maxA": 255
+      },
+      {
+        "x": 2,
+        "y": 0,
+        "coverage": 0.1659,
+        "meanAlpha": 0.1566,
+        "maxA": 255
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "coverage": 0.0723,
+        "meanAlpha": 0.0672,
+        "maxA": 255
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "coverage": 0.292,
+        "meanAlpha": 0.2667,
+        "maxA": 255
+      },
+      {
+        "x": 2,
+        "y": 1,
+        "coverage": 0,
+        "meanAlpha": 0,
+        "maxA": 0
+      },
+      {
+        "x": 1,
+        "y": 2,
+        "coverage": 0.1911,
+        "meanAlpha": 0.1806,
+        "maxA": 255
+      },
+      {
+        "x": 1,
+        "y": 3,
+        "coverage": 0.2863,
+        "meanAlpha": 0.2702,
+        "maxA": 255
+      }
+    ]
+  },
+  {
+    "id": "hypatiaFrostironShieldbreaker",
+    "cls": "blunt",
+    "size": "3x4",
+    "cellCount": 8,
+    "img": "684x1655",
+    "rendered": "129x312@56,4",
+    "low": "0,1:0.0066/255 2,1:0.0036/255",
+    "veryLowCount": 1,
+    "minCoverage": 0.0036,
+    "cellReports": [
+      {
+        "x": 0,
+        "y": 0,
+        "coverage": 0.2036,
+        "meanAlpha": 0.198,
+        "maxA": 255
+      },
+      {
+        "x": 1,
+        "y": 0,
+        "coverage": 0.8413,
+        "meanAlpha": 0.8325,
+        "maxA": 255
+      },
+      {
+        "x": 2,
+        "y": 0,
+        "coverage": 0.1528,
+        "meanAlpha": 0.1472,
+        "maxA": 255
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "coverage": 0.0066,
+        "meanAlpha": 0.0038,
+        "maxA": 255
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "coverage": 0.3139,
+        "meanAlpha": 0.2951,
+        "maxA": 255
+      },
+      {
+        "x": 2,
+        "y": 1,
+        "coverage": 0.0036,
+        "meanAlpha": 0.0026,
+        "maxA": 255
+      },
+      {
+        "x": 1,
+        "y": 2,
+        "coverage": 0.2823,
+        "meanAlpha": 0.2713,
+        "maxA": 255
+      },
+      {
+        "x": 1,
+        "y": 3,
+        "coverage": 0.3008,
+        "meanAlpha": 0.2861,
+        "maxA": 255
+      }
+    ]
+  },
+  {
+    "id": "hypatiaStonebreakerMallet",
+    "cls": "blunt",
+    "size": "3x3",
+    "cellCount": 5,
+    "img": "754x1708",
+    "rendered": "102x232@69,4",
+    "low": "",
+    "veryLowCount": 0,
+    "minCoverage": 0.0403,
+    "cellReports": [
+      {
+        "x": 0,
+        "y": 0,
+        "coverage": 0.0442,
+        "meanAlpha": 0.0414,
+        "maxA": 255
+      },
+      {
+        "x": 1,
+        "y": 0,
+        "coverage": 0.6091,
+        "meanAlpha": 0.5946,
+        "maxA": 255
+      },
+      {
+        "x": 2,
+        "y": 0,
+        "coverage": 0.0403,
+        "meanAlpha": 0.0369,
+        "maxA": 255
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "coverage": 0.1809,
+        "meanAlpha": 0.1699,
+        "maxA": 255
+      },
+      {
+        "x": 1,
+        "y": 2,
+        "coverage": 0.1734,
+        "meanAlpha": 0.1656,
+        "maxA": 255
+      }
+    ]
+  },
+  {
+    "id": "hypatiaMilitiaIronSpear",
+    "cls": "polearm",
+    "size": "1x4",
+    "cellCount": 4,
+    "img": "155x1983",
+    "rendered": "24x312@28,4",
+    "low": "",
+    "veryLowCount": 0,
+    "minCoverage": 0.075,
+    "cellReports": [
+      {
+        "x": 0,
+        "y": 0,
+        "coverage": 0.0998,
+        "meanAlpha": 0.0889,
+        "maxA": 255
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "coverage": 0.075,
+        "meanAlpha": 0.0715,
+        "maxA": 255
+      },
+      {
+        "x": 0,
+        "y": 2,
+        "coverage": 0.092,
+        "meanAlpha": 0.0813,
+        "maxA": 255
+      },
+      {
+        "x": 0,
+        "y": 3,
+        "coverage": 0.0886,
+        "meanAlpha": 0.0786,
+        "maxA": 255
+      }
+    ]
+  },
+  {
+    "id": "hypatiaHolyBellMaul",
+    "cls": "blunt",
+    "size": "3x4",
+    "cellCount": 8,
+    "img": "779x1773",
+    "rendered": "137x312@52,4",
+    "low": "",
+    "veryLowCount": 0,
+    "minCoverage": 0.082,
+    "cellReports": [
+      {
+        "x": 0,
+        "y": 0,
+        "coverage": 0.0922,
+        "meanAlpha": 0.0884,
+        "maxA": 255
+      },
+      {
+        "x": 1,
+        "y": 0,
+        "coverage": 0.6183,
+        "meanAlpha": 0.6089,
+        "maxA": 255
+      },
+      {
+        "x": 2,
+        "y": 0,
+        "coverage": 0.0955,
+        "meanAlpha": 0.0918,
+        "maxA": 255
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "coverage": 0.082,
+        "meanAlpha": 0.0774,
+        "maxA": 255
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "coverage": 0.663,
+        "meanAlpha": 0.6485,
+        "maxA": 255
+      },
+      {
+        "x": 2,
+        "y": 1,
+        "coverage": 0.0869,
+        "meanAlpha": 0.0818,
+        "maxA": 255
+      },
+      {
+        "x": 1,
+        "y": 2,
+        "coverage": 0.1517,
+        "meanAlpha": 0.1404,
+        "maxA": 255
+      },
+      {
+        "x": 1,
+        "y": 3,
+        "coverage": 0.1812,
+        "meanAlpha": 0.1705,
+        "maxA": 255
+      }
+    ]
+  },
+  {
+    "id": "hypatiaFrontierForkSpear",
+    "cls": "polearm",
+    "size": "1x4",
+    "cellCount": 4,
+    "img": "275x1980",
+    "rendered": "43x312@19,4",
+    "low": "",
+    "veryLowCount": 0,
+    "minCoverage": 0.1045,
+    "cellReports": [
+      {
+        "x": 0,
+        "y": 0,
+        "coverage": 0.1528,
+        "meanAlpha": 0.1331,
+        "maxA": 255
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "coverage": 0.1133,
+        "meanAlpha": 0.1009,
+        "maxA": 255
+      },
+      {
+        "x": 0,
+        "y": 2,
+        "coverage": 0.1045,
+        "meanAlpha": 0.0983,
+        "maxA": 255
+      },
+      {
+        "x": 0,
+        "y": 3,
+        "coverage": 0.1052,
+        "meanAlpha": 0.0931,
+        "maxA": 255
+      }
+    ]
+  },
+  {
+    "id": "hypatiaBeastbonePike",
+    "cls": "polearm",
+    "size": "1x4",
+    "cellCount": 4,
+    "img": "164x1866",
+    "rendered": "27x312@27,4",
+    "low": "",
+    "veryLowCount": 0,
+    "minCoverage": 0.1187,
+    "cellReports": [
+      {
+        "x": 0,
+        "y": 0,
+        "coverage": 0.135,
+        "meanAlpha": 0.1256,
+        "maxA": 255
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "coverage": 0.1425,
+        "meanAlpha": 0.1268,
+        "maxA": 255
+      },
+      {
+        "x": 0,
+        "y": 2,
+        "coverage": 0.1375,
+        "meanAlpha": 0.1226,
+        "maxA": 255
+      },
+      {
+        "x": 0,
+        "y": 3,
+        "coverage": 0.1187,
+        "meanAlpha": 0.1075,
+        "maxA": 255
+      }
+    ]
+  },
+  {
+    "id": "hypatiaBriarRiftLance",
+    "cls": "polearm",
+    "size": "1x4",
+    "cellCount": 4,
+    "img": "279x1978",
+    "rendered": "44x312@18,4",
+    "low": "",
+    "veryLowCount": 0,
+    "minCoverage": 0.1195,
+    "cellReports": [
+      {
+        "x": 0,
+        "y": 0,
+        "coverage": 0.1656,
+        "meanAlpha": 0.1526,
+        "maxA": 255
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "coverage": 0.17,
+        "meanAlpha": 0.1543,
+        "maxA": 255
+      },
+      {
+        "x": 0,
+        "y": 2,
+        "coverage": 0.1264,
+        "meanAlpha": 0.1102,
+        "maxA": 255
+      },
+      {
+        "x": 0,
+        "y": 3,
+        "coverage": 0.1195,
+        "meanAlpha": 0.1084,
+        "maxA": 255
+      }
+    ]
+  },
+  {
+    "id": "hypatiaDragonjawMountainquake",
+    "cls": "blunt",
+    "size": "3x4",
+    "cellCount": 8,
+    "img": "875x1575",
+    "rendered": "173x312@34,4",
+    "low": "",
+    "veryLowCount": 0,
+    "minCoverage": 0.1248,
+    "cellReports": [
+      {
+        "x": 0,
+        "y": 0,
+        "coverage": 0.3053,
+        "meanAlpha": 0.2984,
+        "maxA": 255
+      },
+      {
+        "x": 1,
+        "y": 0,
+        "coverage": 0.7503,
+        "meanAlpha": 0.7386,
+        "maxA": 255
+      },
+      {
+        "x": 2,
+        "y": 0,
+        "coverage": 0.2898,
+        "meanAlpha": 0.2836,
+        "maxA": 255
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "coverage": 0.132,
+        "meanAlpha": 0.1277,
+        "maxA": 255
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "coverage": 0.4606,
+        "meanAlpha": 0.4486,
+        "maxA": 255
+      },
+      {
+        "x": 2,
+        "y": 1,
+        "coverage": 0.1248,
+        "meanAlpha": 0.1209,
+        "maxA": 255
+      },
+      {
+        "x": 1,
+        "y": 2,
+        "coverage": 0.2153,
+        "meanAlpha": 0.2053,
+        "maxA": 255
+      },
+      {
+        "x": 1,
+        "y": 3,
+        "coverage": 0.2205,
+        "meanAlpha": 0.2086,
+        "maxA": 255
+      }
+    ]
+  },
+  {
+    "id": "hypatiaGuardBaton",
+    "cls": "blunt",
+    "size": "1x2",
+    "cellCount": 2,
+    "img": "226x1532",
+    "rendered": "22x152@29,4",
+    "low": "",
+    "veryLowCount": 0,
+    "minCoverage": 0.1636,
+    "cellReports": [
+      {
+        "x": 0,
+        "y": 0,
+        "coverage": 0.1794,
+        "meanAlpha": 0.1692,
+        "maxA": 255
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "coverage": 0.1636,
+        "meanAlpha": 0.1545,
+        "maxA": 255
+      }
+    ]
+  },
+  {
+    "id": "hypatiaBonebreakerMace",
+    "cls": "blunt",
+    "size": "1x3",
+    "cellCount": 3,
+    "img": "414x2126",
+    "rendered": "45x232@18,4",
+    "low": "",
+    "veryLowCount": 0,
+    "minCoverage": 0.1667,
+    "cellReports": [
+      {
+        "x": 0,
+        "y": 0,
+        "coverage": 0.3584,
+        "meanAlpha": 0.3452,
+        "maxA": 255
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "coverage": 0.2184,
+        "meanAlpha": 0.2079,
+        "maxA": 255
+      },
+      {
+        "x": 0,
+        "y": 2,
+        "coverage": 0.1667,
+        "meanAlpha": 0.1558,
+        "maxA": 255
+      }
+    ]
+  },
+  {
+    "id": "hypatiaStonemasonSledge",
+    "cls": "blunt",
+    "size": "3x3",
+    "cellCount": 5,
+    "img": "774x1407",
+    "rendered": "128x232@56,4",
+    "low": "",
+    "veryLowCount": 0,
+    "minCoverage": 0.1787,
+    "cellReports": [
+      {
+        "x": 0,
+        "y": 0,
+        "coverage": 0.1787,
+        "meanAlpha": 0.1745,
+        "maxA": 255
+      },
+      {
+        "x": 1,
+        "y": 0,
+        "coverage": 0.7766,
+        "meanAlpha": 0.7655,
+        "maxA": 255
+      },
+      {
+        "x": 2,
+        "y": 0,
+        "coverage": 0.1795,
+        "meanAlpha": 0.1719,
+        "maxA": 255
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "coverage": 0.2792,
+        "meanAlpha": 0.2671,
+        "maxA": 255
+      },
+      {
+        "x": 1,
+        "y": 2,
+        "coverage": 0.2703,
+        "meanAlpha": 0.2592,
+        "maxA": 255
+      }
+    ]
+  },
+  {
+    "id": "hypatiaIronStuddedClub",
+    "cls": "blunt",
+    "size": "1x3",
+    "cellCount": 3,
+    "img": "453x2143",
+    "rendered": "49x232@16,4",
+    "low": "",
+    "veryLowCount": 0,
+    "minCoverage": 0.1925,
+    "cellReports": [
+      {
+        "x": 0,
+        "y": 0,
+        "coverage": 0.377,
+        "meanAlpha": 0.3635,
+        "maxA": 255
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "coverage": 0.3011,
+        "meanAlpha": 0.289,
+        "maxA": 255
+      },
+      {
+        "x": 0,
+        "y": 2,
+        "coverage": 0.1925,
+        "meanAlpha": 0.1839,
+        "maxA": 255
+      }
+    ]
+  },
+  {
+    "id": "hypatiaMilitiaFlail",
+    "cls": "blunt",
+    "size": "2x3",
+    "cellCount": 4,
+    "img": "744x1310",
+    "rendered": "132x232@14,4",
+    "low": "",
+    "veryLowCount": 0,
+    "minCoverage": 0.2816,
+    "cellReports": [
+      {
+        "x": 0,
+        "y": 0,
+        "coverage": 0.2816,
+        "meanAlpha": 0.2676,
+        "maxA": 255
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "coverage": 0.3125,
+        "meanAlpha": 0.3016,
+        "maxA": 255
+      },
+      {
+        "x": 0,
+        "y": 2,
+        "coverage": 0.2967,
+        "meanAlpha": 0.2832,
+        "maxA": 255
+      },
+      {
+        "x": 1,
+        "y": 2,
+        "coverage": 0.3959,
+        "meanAlpha": 0.3895,
+        "maxA": 255
+      }
+    ]
+  }
+]

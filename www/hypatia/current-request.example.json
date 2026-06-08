@@ -1,0 +1,59 @@
+{
+  "requestVersion": 1,
+  "assetType": "weapon",
+  "name": "測試長劍",
+  "category": "sword",
+  "rarity": "common",
+  "bodyGrid": {
+    "type": "weaponBody4x4",
+    "cells": [
+      [1, 2, 3, 4],
+      [5, 6, 7, 8],
+      [9, 10, 11, 12],
+      [13, 14, 15, 16]
+    ]
+  },
+  "bodyShape": [1, 5, 9],
+  "effectGrid": {
+    "type": "backpack6x8",
+    "width": 6,
+    "height": 8
+  },
+  "effectZones": [
+    {
+      "id": "blade_side_bonus",
+      "visual": "star",
+      "target": "weapon",
+      "coords": [
+        { "x": 1, "y": 0 },
+        { "x": 1, "y": 1 },
+        { "x": 1, "y": 2 }
+      ],
+      "effect": {
+        "type": "attackBonusPercent",
+        "value": 10
+      },
+      "description": "右側相鄰武器攻擊力 +10%。"
+    }
+  ],
+  "statsDraft": {
+    "damage": 12,
+    "cooldown": 2.4,
+    "specialEffects": []
+  },
+  "visualStyle": {
+    "prompt": "dark fantasy realistic iron longsword, clean transparent background, detailed metal edge, leather wrapped grip, fits a vertical 1x3 grid silhouette",
+    "negativePrompt": "flat icon, cartoon, blurry, background, duplicate blades, cropped weapon, text, watermark"
+  },
+  "output": {
+    "folder": "weapon system/art-samples/hypatia-drafts/",
+    "fileBaseName": "test_longsword"
+  },
+  "constraints": [
+    "Do not read full project history.",
+    "Do not write into weapon system/item-defs.js automatically.",
+    "Transparent PNG only.",
+    "Weapon silhouette must match bodyShape.",
+    "Effect zones are data only, not painted on the weapon image."
+  ]
+}

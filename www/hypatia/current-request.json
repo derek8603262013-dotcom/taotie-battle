@@ -1,0 +1,15 @@
+{
+  "requestVersion": 1,
+  "status": "empty",
+  "note": "這是給 Hypatia 的目前請求檔。沒有具體武器需求時保持 empty。Codex 需要產圖時，改寫本檔，不要把完整專案歷史交給 Hypatia。",
+  "readFirst": "hypatia/HYPATIA_HANDOFF.md",
+  "doNotRead": [
+    "index.html",
+    "SOP.md",
+    "context/records/會議紀錄.md",
+    "context/records/劇情紀錄.md",
+    "node_modules/",
+    "還原點/"
+  ],
+  "request": null
+}

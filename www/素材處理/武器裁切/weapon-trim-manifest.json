@@ -1,0 +1,191 @@
+{
+  "generatedAt": "2026-05-30T16:05:04.558Z",
+  "options": {
+    "output": "素材處理/武器裁切",
+    "padding": 4,
+    "alphaThreshold": 16,
+    "bgThreshold": 24,
+    "edgePercentile": 0.004,
+    "transparentBg": true,
+    "dryRun": false,
+    "all": false,
+    "input": "場景/地牢/怪物"
+  },
+  "count": 6,
+  "records": [
+    {
+      "input": "C:\\Users\\derek\\OneDrive\\桌面\\饕餮乾坤袋 吞噬亂鬥\\場景\\地牢\\怪物\\半獸人\\半獸人 武器.png",
+      "output": "C:\\Users\\derek\\OneDrive\\桌面\\饕餮乾坤袋 吞噬亂鬥\\素材處理\\武器裁切\\半獸人\\半獸人 武器.trim.png",
+      "originalSize": {
+        "width": 1024,
+        "height": 1536
+      },
+      "bbox": {
+        "left": 285,
+        "top": 58,
+        "right": 741,
+        "bottom": 1487,
+        "width": 457,
+        "height": 1430
+      },
+      "contentPixels": 140865,
+      "background": {
+        "r": 1,
+        "g": 0,
+        "b": 0,
+        "a": 255,
+        "transparent": false
+      },
+      "warnings": [],
+      "outputSize": {
+        "width": 457,
+        "height": 1430
+      }
+    },
+    {
+      "input": "C:\\Users\\derek\\OneDrive\\桌面\\饕餮乾坤袋 吞噬亂鬥\\場景\\地牢\\怪物\\羊頭人\\羊頭人武器.png",
+      "output": "C:\\Users\\derek\\OneDrive\\桌面\\饕餮乾坤袋 吞噬亂鬥\\素材處理\\武器裁切\\羊頭人\\羊頭人武器.trim.png",
+      "originalSize": {
+        "width": 1024,
+        "height": 1536
+      },
+      "bbox": {
+        "left": 64,
+        "top": 81,
+        "right": 991,
+        "bottom": 1431,
+        "width": 928,
+        "height": 1351
+      },
+      "contentPixels": 232507,
+      "background": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 0,
+        "transparent": true
+      },
+      "warnings": [],
+      "outputSize": {
+        "width": 928,
+        "height": 1351
+      }
+    },
+    {
+      "input": "C:\\Users\\derek\\OneDrive\\桌面\\饕餮乾坤袋 吞噬亂鬥\\場景\\地牢\\怪物\\哥布林\\哥布林武器.png",
+      "output": "C:\\Users\\derek\\OneDrive\\桌面\\饕餮乾坤袋 吞噬亂鬥\\素材處理\\武器裁切\\哥布林\\哥布林武器.trim.png",
+      "originalSize": {
+        "width": 1024,
+        "height": 1536
+      },
+      "bbox": {
+        "left": 146,
+        "top": 97,
+        "right": 916,
+        "bottom": 1419,
+        "width": 771,
+        "height": 1323
+      },
+      "contentPixels": 179393,
+      "background": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 0,
+        "transparent": true
+      },
+      "warnings": [],
+      "outputSize": {
+        "width": 771,
+        "height": 1323
+      }
+    },
+    {
+      "input": "C:\\Users\\derek\\OneDrive\\桌面\\饕餮乾坤袋 吞噬亂鬥\\場景\\地牢\\怪物\\骷髏\\骷髏武器.png",
+      "output": "C:\\Users\\derek\\OneDrive\\桌面\\饕餮乾坤袋 吞噬亂鬥\\素材處理\\武器裁切\\骷髏\\骷髏武器.trim.png",
+      "originalSize": {
+        "width": 1024,
+        "height": 1536
+      },
+      "bbox": {
+        "left": 205,
+        "top": 66,
+        "right": 871,
+        "bottom": 1460,
+        "width": 667,
+        "height": 1395
+      },
+      "contentPixels": 156669,
+      "background": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 0,
+        "transparent": true
+      },
+      "warnings": [],
+      "outputSize": {
+        "width": 667,
+        "height": 1395
+      }
+    },
+    {
+      "input": "C:\\Users\\derek\\OneDrive\\桌面\\饕餮乾坤袋 吞噬亂鬥\\場景\\地牢\\怪物\\骷髏\\骷髏盾牌.png",
+      "output": "C:\\Users\\derek\\OneDrive\\桌面\\饕餮乾坤袋 吞噬亂鬥\\素材處理\\武器裁切\\骷髏\\骷髏盾牌.trim.png",
+      "originalSize": {
+        "width": 1024,
+        "height": 1536
+      },
+      "bbox": {
+        "left": 32,
+        "top": 240,
+        "right": 991,
+        "bottom": 1272,
+        "width": 960,
+        "height": 1033
+      },
+      "contentPixels": 805979,
+      "background": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 0,
+        "transparent": true
+      },
+      "warnings": [],
+      "outputSize": {
+        "width": 960,
+        "height": 1033
+      }
+    },
+    {
+      "input": "C:\\Users\\derek\\OneDrive\\桌面\\饕餮乾坤袋 吞噬亂鬥\\場景\\地牢\\怪物\\羅瑟恩\\羅瑟恩 武器.png",
+      "output": "C:\\Users\\derek\\OneDrive\\桌面\\饕餮乾坤袋 吞噬亂鬥\\素材處理\\武器裁切\\羅瑟恩\\羅瑟恩 武器.trim.png",
+      "originalSize": {
+        "width": 1024,
+        "height": 1536
+      },
+      "bbox": {
+        "left": 379,
+        "top": 54,
+        "right": 640,
+        "bottom": 1484,
+        "width": 262,
+        "height": 1431
+      },
+      "contentPixels": 158018,
+      "background": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 0,
+        "transparent": true
+      },
+      "warnings": [],
+      "outputSize": {
+        "width": 262,
+        "height": 1431
+      }
+    }
+  ]
+}

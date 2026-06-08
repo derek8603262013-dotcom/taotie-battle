@@ -1,0 +1,46 @@
+{
+  "generatedAt": "2026-06-07T14:39:22.703Z",
+  "options": {
+    "output": "weapon system\\art-samples\\2026-06-07-redraw-audit\\trimmed",
+    "padding": 6,
+    "alphaThreshold": 16,
+    "bgThreshold": 30,
+    "edgePercentile": 0.004,
+    "transparentBg": true,
+    "dryRun": false,
+    "all": false,
+    "input": "weapon system\\art-samples\\2026-06-07-redraw-audit\\redraw-guard-mini-halberd.alpha.webp"
+  },
+  "count": 1,
+  "records": [
+    {
+      "input": "C:\\Users\\derek\\OneDrive\\桌面\\饕餮乾坤袋 吞噬亂鬥\\weapon system\\art-samples\\2026-06-07-redraw-audit\\redraw-guard-mini-halberd.alpha.png",
+      "output": "C:\\Users\\derek\\OneDrive\\桌面\\饕餮乾坤袋 吞噬亂鬥\\weapon system\\art-samples\\2026-06-07-redraw-audit\\trimmed\\redraw-guard-mini-halberd.alpha.trim.png",
+      "originalSize": {
+        "width": 1086,
+        "height": 1448
+      },
+      "bbox": {
+        "left": 320,
+        "top": 49,
+        "right": 611,
+        "bottom": 1415,
+        "width": 292,
+        "height": 1367
+      },
+      "contentPixels": 102311,
+      "background": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 0,
+        "transparent": true
+      },
+      "warnings": [],
+      "outputSize": {
+        "width": 292,
+        "height": 1367
+      }
+    }
+  ]
+}
